@@ -6,74 +6,107 @@ permalink: scrum.html
 
 ## Qu'est-ce que Scrum ?
 
-Scrum est l'une des méthodes agiles les plus populaires. 
+Scrum est l'une des méthodes agiles les plus utilisées.
 
-Scrum est un cadre de travail ("framework") léger qui aide les personnes, les équipes et les organisations à générer de la valeur grâce à des solutions adaptatives pour des problèmes complexes.
+Scrum est un cadre de travail léger (*framework*) qui aide les personnes, les équipes et les organisations à générer de la valeur grâce à des solutions adaptatives pour des problèmes complexes. Il peut être utilisé dans de nombreux domaines : développement logiciel, aéronautique, construction, enseignement ou recherche.
 
-Scrum est utilisé dans différents domaines comme le logiciel, l'aéronautique ou le bâtiment.
+Scrum repose sur l'apprentissage empirique : les décisions sont prises à partir de ce que l'équipe observe et apprend. Ce cadre favorise notamment :
 
-Voici les avantages que Scrum apporte, selon le livre de référence de Claude Aubry (Dunod, 2010):
+- des cycles courts avec des rétroactions fréquentes ;
+- la transparence sur le travail et les difficultés rencontrées ;
+- l'adaptation continue au contexte et aux changements ;
+- la priorité aux éléments ayant le plus de valeur ;
+- l'auto-gestion et la responsabilité collective ;
+- une amélioration continue des pratiques.
 
-- Une approche empirique (la connaissance vient de l'expérience).
-- Un rythme court, des blocs de temps fixes qui créent une régularité, et permettent des rétroactions fréquentes.
-- La priorisation, concentration sur l'essentiel.
-- L'autogestion, la dynamique d'équipe.
-- La transparence, un management visuel.
-- L'émergence de nouvelles idées.
+Scrum n'est pas une méthode prescrivant une suite détaillée de tâches. C'est un cadre simple à comprendre, mais qui demande de la pratique pour être appliqué efficacement.
 
 ## Les éléments de Scrum
 
-Voici les éléments constitutifs de scrum:
+Scrum rassemble trois éléments principaux :
 
-- 3 rôles.
-- 5 événements.
-- 3 artefacts.
+| Élément | Nombre |
+|---|---:|
+| Responsabilités dans la Scrum Team | 3 |
+| Événements | 5 |
+| Artefacts | 3 |
 
-### Rôles
+### Responsabilités
 
-1. *Scrum Team* : L’unité fondamentale de Scrum est une petite équipe, la Scrum Team. Elle est autonome, pluridisciplinaire et autogérée. Elle participe activement à tous les événements du sprint. 
-2. *Product Owner* (PO) : Personne ayant la responsabilité de produire et de maintenir à jour le carnet de produit (PBL). C'est elle qui détermine les priorités et qui prend les décisions d'orientation du projet.
-3. *Scrum Master* (SM) : Membre de l'équipe dont l'objectif principal est de la protéger des perturbations extérieures. Elle est complètement transparente pour la communication entre l'équipe et les clients et n'a aucun pouvoir hiérarchique sur l'équipe. C'est en revanche une facilitatrice pour les problèmes non techniques de l'équipe.
+Une **Scrum Team** est une petite équipe pluridisciplinaire et auto-gérée. Elle réunit généralement dix personnes au maximum et comprend trois responsabilités :
 
-### Evénements
+1. **Product Owner** (PO) : responsable de la maximisation de la valeur produite par l'équipe. Le Product Owner définit les objectifs du produit, gère le Product Backlog et décide de l'ordre des éléments qui y sont inscrits.
+2. **Scrum Master** (SM) : responsable de l'efficacité de la Scrum Team. Il ou elle accompagne l'équipe dans l'application de Scrum, aide à résoudre les obstacles, facilite les événements et soutient les parties prenantes. Le Scrum Master n'est pas responsable de la hiérarchie de l'équipe ni du suivi détaillé de ses tâches.
+3. **Developers** : responsables de la création de chaque incrément utilisable. Ils planifient le travail, construisent le produit, vérifient sa qualité et assurent le respect de la Definition of Done.
 
-Scrum s'appuie sur le découpage d'un projet en « unités de temps », nommées *sprints*. Les *sprints* peuvent durer entre quelques heures et un mois (avec un *sprint* médian à deux semaines). Chaque *sprint* commence par une estimation suivie d'une planification opérationnelle (Sprint Planning). Le *sprint* se termine par une démonstration de ce qui a été achevé (Sprint Review). 
+### Événements
 
-Avant de démarrer un nouveau sprint, l'équipe réalise une **rétrospective**. Cette technique analyse le déroulement du *sprint* achevé, afin d'améliorer ses pratiques.
+Scrum organise le travail en **sprints** : des cycles de durée fixe d'un mois maximum, souvent d'une ou deux semaines. Chaque sprint permet de produire une nouvelle version utilisable du produit.
 
-Les 5 événements prescrits par Scrum:
+Les cinq événements prescrits par Scrum sont :
 
-1. *Sprint* : unité de temps. Nom d'une itération dans Scrum. Cette itération dure 1 mois maximum en théorie, mais en pratique entre 2 et 4 semaines. 
-2. *Sprint Planning* : Réunion de planification de sprint.
-3. *Daily Scrum* : Réunion quotidienne de quinze minutes maximum pour faire le point sur ce qui a été fait depuis la dernière mêlée, ce qu'il est prévu de faire jusqu'à la prochaine et quels sont les obstacles rencontrés durant le travail.
-4. *Sprint Review* : Séance de démonstration du résultat. Sont présents à cette réunion le Product Owner, les membres de l’équipe, le Scrum Master, ainsi que les clients, utilisateurs, parties prenantes, experts, décideurs, et toute autre personne intéressée. C'est une activité d’inspection et d’adaptation pour le produit.
-5. *Sprint Retrospective* : Séance rétrospective pour l'amélioration des pratiques de l'équipe. Permet d’inspecter et d’adapter le processus et l’environnement. C’est l’opportunité pour l’équipe d’échanger sur ce qui fonctionne bien et sur ce qui ne fonctionne pas, et de s’accorder sur des changements à expérimenter. Peut prendre de nombreux formats, y compris "célébrer" (petite fête, repas).
+1. **Sprint** : cycle de travail fixe pendant lequel l'équipe poursuit un Sprint Goal et produit un incrément conforme à la Definition of Done.
+2. **Sprint Planning** : jusqu'à huit heures pour un sprint d'un mois, avec des durées réduites pour les sprints plus courts. L'équipe définit le Sprint Goal, sélectionne les éléments du Product Backlog et prépare le plan de travail.
+3. **Daily Scrum** : réunion quotidienne de quinze minutes maximum réservée aux développeurs. Elle permet d'inspecter les progrès vers le Sprint Goal et d'adapter le plan du Sprint Backlog.
+4. **Sprint Review** : à la fin du sprint, l'équipe présente les résultats aux parties prenantes. Ensemble, ils examinent l'incrément et adaptent le Product Backlog en tenant compte de nouvelles informations.
+5. **Sprint Retrospective** : jusqu'à trois heures pour un sprint d'un mois. L'équipe inspecte ses relations de travail, ses outils, ses processus et ses résultats, puis choisit des améliorations à expérimenter pendant le sprint suivant.
 
-### Artefacts (Scrum Artifacts)
+Pour davantage de formats de rétrospective, voir [le chapitre consacré aux rétrospectives](retrospectives.html).
 
-1. *Product Backlog* (« carnet du produit ») : Liste des fonctionnalités, des fonctions, des exigences, des améliorations et des correctifs qui sont nécessaires à l'évolution du produit ; celui-ci est dynamique sur tout le cycle de vie du produit.
-2. *Sprint Backlog* (« carnet de sprint ») : Liste des tâches à accomplir pendant un sprint. Elles correspondent à la réalisation des éléments de carnet de produit affectés au sprint ;
-3. *Burndown Chart* (« graphique d'avancement ») : Graphique qui représente l'évolution du reste à faire total de jour en jour (pour les sprints) ou de sprint en sprint (pour les nouvelles éditions).
+### Artefacts
 
-Sur la gestion du Product Backlog dans Git, voir [une vidéo](https://www.youtube.com/watch?v=zg6JmIyvpa0).
+Les trois artefacts Scrum rendent le travail visible et favorisent l'inspection et l'adaptation :
+
+1. **Product Backlog** : liste évolutive des besoins nécessaires à l'amélioration du produit. Le Product Owner est responsable de sa gestion. Chaque élément est priorisé selon sa valeur, son urgence, ses risques et sa dépendance aux autres éléments.
+   - Engagement associé : le **Product Goal**, qui décrit l'état futur recherché pour le produit.
+2. **Sprint Backlog** : plan formé par le Sprint Goal, les éléments du Product Backlog sélectionnés pour le sprint et un plan d'action pour les réaliser.
+   - Engagement associé : le **Sprint Goal**, qui donne une direction commune à l'équipe.
+3. **Incrément** : somme de toutes les modifications terminées pendant le sprint. Pour être présenté, il doit être utilisable et respecter la **Definition of Done**.
+   - Engagement associé : la **Definition of Done**, qui définit la qualité et l'état d'achèvement attendu.
+
+Le **Burndown Chart** (« graphique d'avancement ») peut être utilisé pour visualiser le travail restant. Il ne fait pas partie des artefacts obligatoires de Scrum.
+
+Pour la gestion du Product Backlog dans Git, voir [une vidéo sur YouTube](https://www.youtube.com/watch?v=zg6JmIyvpa0).
 
 ## Pratiques
 
-* Les [rétrospectives scrum](retrospectives.html). Voir le chapitre dédié.
+### Planning Poker
 
-### Planning poker
+Le Planning Poker est un jeu d'estimation permettant à une équipe d'évaluer collectivement la taille relative d'un besoin ou d'une tâche. Il est souvent utilisé pendant le Sprint Planning ou la préparation du Product Backlog.
 
-Une façon ludique de produire des estimations sur l'effort de développement de fonctionnalités. Les groupes utilisent cette technique durant le "sprint planning meeting", pour décider le nombre de tâches qui entrent dans le "sprint backlog".
+- Chaque personne estime en secret, puis les estimations sont révélées simultanément.
+- Les écarts provoquent des discussions sur les attentes, la complexité, les risques et les connaissances manquantes.
+- Les valeurs représentent des **story points** : elles expriment une taille relative, pas une durée fixe.
+- Les cartes peuvent suivre une séquence telle que 1, 2, 3, 5, 8, 13 ou 21, inspirée de la suite de Fibonacci.
 
-- On attribue des "story points", pas des unités de temps fixes. 
-- On utilise des valeurs - 1, 2, 3, 5, 8, 13, 21... - issues de la suite de la Suite de Fibonacci.
+L'objectif n'est pas d'obtenir une estimation « exacte », mais d'améliorer la compréhension commune et de faciliter les décisions de planification.
 
-[Voir Wikipédia](https://fr.wikipedia.org/wiki/Planning_poker).
+Voir [la page Wikipédia sur le Planning Poker](https://fr.wikipedia.org/wiki/Planning_poker).
 
-Exemples de tableaux de gestion de projet
+## Exemple de sprint
 
-### Ressources Scrum
+Dans un projet de création d'un site web, une équipe pourrait avoir les éléments suivants :
 
-- **The Scrum Guide** : [scrumguides.org](https://scrumguides.org/) - la source officielle écrite par Ken Schwaber et Jeff Sutherland, co-crétateurs de Scrum. On y trouve le "official Scrum Guide", aussi dans une traduction en français. C'est un document de 15 pages, sous licence Creative Commons by‐sa.
+| Élément | Exemple |
+|---|---|
+| Product Goal | Permettre aux visiteurs de trouver rapidement les informations sur les formations |
+| Sprint Goal | Permettre à un visiteur de consulter les cours disponibles |
+| Sprint Backlog | Récupérer les cours, concevoir la liste, créer les filtres et tester la navigation |
+| Incrément | Une page de cours publiée et utilisable |
+| Definition of Done | Code vérifié, contenu validé, responsive, accessible et déployé |
 
-- **[The Scrum Checklist](https://www.crisp.se/scrum/checklist)** - une checklist utile pour aider à implémenter Scrum dans une équipe.
+Cette situation montre comment Scrum relie les objectifs du produit, le travail du sprint et le résultat concret livré à la fin du cycle.
+
+## Questions de révision
+
+- Quels sont les trois rôles, ou plutôt les trois responsabilités, de Scrum ?
+- Quelle différence existe entre le Product Backlog et le Sprint Backlog ?
+- À quoi sert le Sprint Goal ?
+- Pourquoi la Sprint Retrospective est-elle essentielle ?
+- Que signifie une Definition of Done commune ?
+
+## Ressources Scrum
+
+- **The Scrum Guide** : [scrumguides.org](https://scrumguides.org/) - la source officielle écrite par Ken Schwaber et Jeff Sutherland, les co-créateurs de Scrum. Le guide est disponible en français sous licence Creative Commons Attribution-ShareAlike.
+- **[The Scrum Checklist](https://www.crisp.se/scrum/checklist)** : une checklist utile pour aider à mettre en œuvre Scrum dans une équipe.
+- **[EduScrum](https://eduscrum.nl/)** : des pistes pour adapter Scrum à un contexte éducatif.
